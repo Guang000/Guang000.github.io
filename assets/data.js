@@ -6,7 +6,7 @@
 // ---------- News (newest first). First 8 shown by default. ----------
 const NEWS = [
   { date: "2026/12", html: 'Two papers have been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI 2027</a>!' },
-  { date: "2026/11", html: 'Four papers on dataset distillation (<a href="https://arxiv.org/abs/2611.35659" target="_blank" rel="noopener">TED</a>, <a href="https://arxiv.org/abs/2611.35662" target="_blank" rel="noopener">MaDeS</a>, <a href="https://arxiv.org/abs/2611.35544" target="_blank" rel="noopener">GFG</a>, <a href="https://arxiv.org/abs/2611.35415" target="_blank" rel="noopener">LLM-DD</a>) were released!' },
+  { date: "2026/11", html: 'Five papers on dataset distillation (<a href="https://arxiv.org/abs/2611.35659" target="_blank" rel="noopener">TED</a>, <a href="https://arxiv.org/abs/2611.35662" target="_blank" rel="noopener">MaDeS</a>, <a href="https://arxiv.org/abs/2611.35544" target="_blank" rel="noopener">GFG</a>, <a href="https://arxiv.org/abs/2611.35415" target="_blank" rel="noopener">LLM-DD</a>, <a href="https://arxiv.org/abs/2609.34299" target="_blank" rel="noopener">DSM</a>) were released!' },
   { date: "2026/10", html: '<a href="https://arxiv.org/abs/2610.36523" target="_blank" rel="noopener">HSC-Bench</a> was released!' },
   { date: "2026/09", html: '<a href="https://arxiv.org/abs/2505.13300" target="_blank" rel="noopener">DD-Ranking</a> was selected as an Oral in the ED Track of <a href="https://neurips.cc/Conferences/2026" target="_blank" rel="noopener">NeurIPS 2026</a> (Top 0.4%)!' },
   { date: "2026/09", html: 'Three papers have been accepted to <a href="https://neurips.cc/Conferences/2026" target="_blank" rel="noopener">NeurIPS 2026</a>!' },
@@ -21,13 +21,6 @@ const NEWS = [
   { date: "2026/02", html: 'Invited to serve as an Area Chair for <a href="https://2026.acmmm.org/" target="_blank" rel="noopener">ACM MM 2026</a>!' },
   { date: "2026/02", html: 'Our paper has been accepted to <a href="https://cvpr.thecvf.com/Conferences/2026" target="_blank" rel="noopener">CVPR 2026</a>!' },
   { date: "2026/01", html: 'Our paper has been accepted to <a href="https://iclr.cc/Conferences/2026" target="_blank" rel="noopener">ICLR 2026</a>!' },
-  { date: "2025/12", html: 'Invited to serve as a reviewer for <a href="https://link.springer.com/journal/11263" target="_blank" rel="noopener">IJCV</a>!' },
-  { date: "2025/11", html: 'Our paper has been accepted to <a href="https://aaai.org/conference/aaai/aaai-26/" target="_blank" rel="noopener">AAAI 2026</a> (Oral)!' },
-  { date: "2025/10", html: 'Our research was featured in <a href="https://www.hokudai.ac.jp/news/2025/10/ai-8.html" target="_blank" rel="noopener">Hokkaido University Press</a>!' },
-  { date: "2025/10", html: 'Our paper has been accepted by <a href="https://jmlr.org/tmlr/" target="_blank" rel="noopener">TMLR</a>!' },
-  { date: "2025/09", html: 'Our paper has been accepted to <a href="https://neurips.cc/Conferences/2025" target="_blank" rel="noopener">NeurIPS 2025</a>!' },
-  { date: "2025/08", html: 'Invited to serve as a reviewer for <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34" target="_blank" rel="noopener">TPAMI</a>!' },
-  { date: "2025/07", html: 'Our paper has been accepted to <a href="https://iccv.thecvf.com/Conferences/2025" target="_blank" rel="noopener">ICCV 2025</a> (Highlight)!' }
 ];
 
 // ---------- Publications ----------
