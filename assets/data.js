@@ -104,11 +104,11 @@ const PUBS = [
     links: [ ["arXiv","https://arxiv.org/abs/2511.17890"] ] },
 
   // ===== Conference =====
-  { type: "conference", venue: "AAAI 2027", year: 2027, venueFull: 'AAAI Conference on Artificial Intelligence (AAAI)', pubinfo: '2027',
+  { type: "conference", venue: "AAAI 2027", year: 2027, venueFull: 'AAAI Conference on Artificial Intelligence (AAAI)', pubinfo: 'Montréal, QC, Canada, 2027',
     title: "Efficient Video Dataset Distillation via Cluster-Guided Prototype Blending",
     authors: "Chongle Ren, Guang Li, Wenbo Huang, Naoki Saito, Takahiro Ogawa, Miki Haseyama",
     links: [ ["arXiv","https://arxiv.org/abs/2608.03269"], ["Paper",""] ] },
-  { type: "conference", venue: "AAAI 2027", year: 2027, venueFull: 'AAAI Conference on Artificial Intelligence (AAAI)', pubinfo: '2027',
+  { type: "conference", venue: "AAAI 2027", year: 2027, venueFull: 'AAAI Conference on Artificial Intelligence (AAAI)', pubinfo: 'Montréal, QC, Canada, 2027',
     title: "Self-Supervised Representation-Guided Generative Dataset Distillation",
     authors: "Mingzhuo Li, Guang Li, Linfeng Ye, Jiafeng Mao, Takahiro Ogawa, Konstantinos N. Plataniotis, Miki Haseyama",
     links: [ ["arXiv","https://arxiv.org/abs/2608.03218"], ["Paper",""] ] },
