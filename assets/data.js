@@ -16,9 +16,9 @@ const NEWS = [
   { date: "2026/07", html: 'I was recognized as an Outstanding Reviewer for <a href="https://eccv.ecva.net/Conferences/2026" target="_blank" rel="noopener">ECCV 2026</a>!' },
   { date: "2026/06", html: 'One paper has been accepted to <a href="https://eccv.ecva.net/Conferences/2026" target="_blank" rel="noopener">ECCV 2026</a>!' },
   { date: "2026/05", html: 'I received a Gold Reviewer Award at <a href="https://icml.cc/Conferences/2026" target="_blank" rel="noopener">ICML 2026</a>!' },
-  { date: "2026/03", html: 'I was invited to give a talk about DD at <a href="https://www.osaka-u.ac.jp/en" target="_blank" rel="noopener">The University of Osaka</a>!' },
+  { date: "2026/03", html: 'I gave a talk about DD at <a href="https://www.osaka-u.ac.jp/en" target="_blank" rel="noopener">The University of Osaka</a>!' },
   { date: "2026/03", html: '<a href="https://arxiv.org/abs/2603.06658" target="_blank" rel="noopener">ASMIL</a> was featured in <a href="https://www.hokudai.ac.jp/news/2026/03/post-2211.html" target="_blank" rel="noopener">Hokkaido University Press</a>!' },
-  { date: "2026/02", html: 'I was invited to serve as an Area Chair for <a href="https://2026.acmmm.org/" target="_blank" rel="noopener">ACM MM 2026</a>!' },
+  { date: "2026/02", html: 'I will serve as an Area Chair for <a href="https://2026.acmmm.org/" target="_blank" rel="noopener">ACM MM 2026</a>!' },
   { date: "2026/02", html: 'One paper has been accepted to <a href="https://cvpr.thecvf.com/Conferences/2026" target="_blank" rel="noopener">CVPR 2026</a>!' },
   { date: "2026/01", html: 'One paper has been accepted to <a href="https://iclr.cc/Conferences/2026" target="_blank" rel="noopener">ICLR 2026</a>!' },
 ];
