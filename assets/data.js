@@ -5,7 +5,7 @@
 
 // ---------- News (newest first). First 8 shown by default. ----------
 const NEWS = [
-  { date: "2026/12", html: 'My research proposal has been selected for <a href="https://www.jst.go.jp/pr/info/info1892/index.html" target="_blank" rel="noopener">JST BOOST</a>!' },
+  { date: "2026/12", html: 'My research proposal has been selected for <a href="https://www.jst.go.jp/pr/info/info1892/index.html" target="_blank" rel="noopener">JST BOOST</a> (the only one from Hokkaido University in 2026)!' },
   { date: "2026/12", html: 'Two papers (<a href="https://arxiv.org/abs/2608.03269" target="_blank" rel="noopener">ProtoBlend</a>, <a href="https://arxiv.org/abs/2608.03218" target="_blank" rel="noopener">SRG</a>) have been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI 2027</a>!' },
   { date: "2026/11", html: 'Five papers on dataset distillation (<a href="https://arxiv.org/abs/2611.35659" target="_blank" rel="noopener">TED</a>, <a href="https://arxiv.org/abs/2611.35662" target="_blank" rel="noopener">MaDeS</a>, <a href="https://arxiv.org/abs/2611.35544" target="_blank" rel="noopener">GFG</a>, <a href="https://arxiv.org/abs/2611.35415" target="_blank" rel="noopener">LLM-DD</a>, <a href="https://arxiv.org/abs/2609.34299" target="_blank" rel="noopener">DSM</a>) were released!' },
   { date: "2026/10", html: '<a href="https://arxiv.org/abs/2610.36523" target="_blank" rel="noopener">HSC-Bench</a> was released!' },
