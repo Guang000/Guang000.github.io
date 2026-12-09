@@ -351,7 +351,7 @@ const AWARDS_STUDENTS = [
 
 // ---------- Funding ----------
 const FUNDING = [
-  { date: "2027 – 2032", html: '<a href="https://www.jst.go.jp/program/boost/yr/" target="_blank" rel="noopener">JST BOOST Next-Generation AI Researcher Program (Support for Young Researchers)</a> (PI)' },
+  { date: "2027 – 2032", html: '<a href="https://www.jst.go.jp/program/boost/yr/" target="_blank" rel="noopener">JST BOOST Next-Generation AI Researcher Program</a> (PI)' },
   { date: "2026/10 – 2027/03", html: '<a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/" target="_blank" rel="noopener">NVIDIA Academic Grant Program</a> (PI)' },
   { date: "2025/04 – 2028/03", html: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-25K21218/" target="_blank" rel="noopener">JSPS Grant-in-Aid for Early-Career Scientists</a> (PI)' },
   { date: "2024/07 – 2026/03", html: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K23849/" target="_blank" rel="noopener">JSPS Grant-in-Aid for Research Activity Start-up</a> (PI)' },
