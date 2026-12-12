@@ -169,6 +169,7 @@ const PUBS = [
   { type: "conference", venue: "NeurIPSW 2025", year: 2025, venueFull: 'International Conference on Neural Information Processing Systems (NeurIPS) Workshops', pubinfo: 'pp. 1–22, San Diego, CA, USA, 2025',
     title: "Information-Guided Diffusion Sampling for Dataset Distillation",
     authors: "Linfeng Ye, Shayan Mohajer Hamidi, Guang Li, Takahiro Ogawa, Miki Haseyama, Konstantinos N. Plataniotis",
+    note: "Featured in Hokkaido University Press",
     links: [ ["arXiv","https://arxiv.org/abs/2507.04619"], ["Paper","https://openreview.net/forum?id=o2HVbnmazF"], ["Link","https://spigmworkshopv3.github.io/papers/"] ] },
   { type: "conference", venue: "ICCV 2025", year: 2025, venueFull: 'IEEE/CVF International Conference on Computer Vision (ICCV)', pubinfo: 'pp. 2941–2950, Honolulu, HI, USA, 2025', selected: true, accepted: "2025/07", badge: "HIGHLIGHT",
     title: "Dataset Distillation via Vision-Language Category Prototype",
