@@ -5,6 +5,7 @@
 
 // ---------- News (newest first). First 8 shown by default. ----------
 const NEWS = [
+  { date: "2026/12", html: '<a href="https://openreview.net/forum?id=sG6xEnJOOo" target="_blank" rel="noopener">TGVF</a> was featured in <a href="https://www.denso.com/jp/ja/newsroom/news/2026/20261214-02/" target="_blank" rel="noopener">DENSO News</a>!' },
   { date: "2026/12", html: 'My research proposal has been selected for <a href="https://www.jst.go.jp/pr/info/info1892/index.html" target="_blank" rel="noopener">JST BOOST</a> (the only one from Hokkaido University in 2026)!' },
   { date: "2026/12", html: 'Two papers (<a href="https://arxiv.org/abs/2608.03269" target="_blank" rel="noopener">ProtoBlend</a>, <a href="https://arxiv.org/abs/2608.03218" target="_blank" rel="noopener">SRG</a>) have been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI 2027</a>!' },
   { date: "2026/11", html: 'Five papers on dataset distillation (<a href="https://arxiv.org/abs/2611.35659" target="_blank" rel="noopener">TED</a>, <a href="https://arxiv.org/abs/2611.35662" target="_blank" rel="noopener">MaDeS</a>, <a href="https://arxiv.org/abs/2611.35544" target="_blank" rel="noopener">GFG</a>, <a href="https://arxiv.org/abs/2611.35415" target="_blank" rel="noopener">LLM-DD</a>, <a href="https://arxiv.org/abs/2609.34299" target="_blank" rel="noopener">DSM</a>) were released!' },
@@ -118,7 +119,7 @@ const PUBS = [
   { type: "conference", venue: "NeurIPS 2026", year: 2026, selected: true, accepted: "2026/09", venueFull: 'International Conference on Neural Information Processing Systems (NeurIPS)', pubinfo: 'pp. 1–32, Sydney, Australia, 2026',
     title: "Closed-Form Linear-Probe Dataset Distillation for Pre-Trained Vision Models",
     authors: "Bincheng Peng*, Guang Li*, Ping Liu, Takahiro Ogawa, Miki Haseyama",
-    note: "*Equal Contribution · Featured in Hokkaido University Press",
+    note: "*Equal Contribution",
     links: [ ["arXiv","https://arxiv.org/abs/2605.07194"], ["Paper","https://openreview.net/forum?id=L9EoOgA982"], ["Code","https://github.com/Guang000/CLP-DD"], ["Link","https://guang000.github.io/CLP-DD-Webpage/"] ] },
   { type: "conference", venue: "NeurIPS 2026", badge: "ORAL", year: 2026, selected: true, accepted: "2026/09", venueFull: 'International Conference on Neural Information Processing Systems (NeurIPS), ED Track', pubinfo: 'pp. 1–27, Atlanta, GA, USA, 2026',
     title: "DD-Ranking: Rethinking the Evaluation of Dataset Distillation",
@@ -133,6 +134,7 @@ const PUBS = [
   { type: "conference", venue: "NeurIPSW 2026", year: 2026, venueFull: 'International Conference on Neural Information Processing Systems (NeurIPS) Workshops', pubinfo: 'pp. 1–28, Sydney, Australia, 2026',
     title: "Seeing with Intent: Target-Guided Visual Foveation for Multimodal Reasoning",
     authors: "Minghao Yang, Ren Togo, Guang Li, Keisuke Sano, Hanju Lee, Shinya Kojima, Takahiro Ogawa, Miki Haseyama",
+    note: "Featured in DENSO News",
     links: [ ["Paper","https://openreview.net/forum?id=sG6xEnJOOo"], ["Link","https://vlm4rwd.github.io/papers.html"] ] },
   { type: "conference", venue: "ICIP 2026", year: 2026, badge: "ORAL", venueFull: 'IEEE International Conference on Image Processing (ICIP), OJSP Track', pubinfo: 'Tampere, Finland, 2026',
     title: "SAS: Semantic-Aware Sampling for Generative Dataset Distillation",
@@ -365,6 +367,7 @@ const FUNDING = [
 
 // ---------- Media Coverage ----------
 const MEDIA = [
+  { date: "2026/12/14", html: 'デンソー、機械学習分野の国際会議「NeurIPS 2026」に研究論文4本が採択 — <b>デンソー ニュースリリース</b> <a href="https://www.denso.com/jp/ja/newsroom/news/2026/20261214-02/" target="_blank" rel="noopener">[Link]</a>' },
   { date: "2026/08/19", html: '少数の合成画像で細かな違いを学ぶ省資源型AI技術を開発～AIが見るべき場所を残す新たなデータセット蒸留手法FD²～ — <b>北海道大学 プレスリリース</b> <a href="https://www.hokudai.ac.jp/news/2026/08/aiaifd.html" target="_blank" rel="noopener">[Link]</a>' },
   { date: "2026/03/09", html: '注意の「揺らぎ」を抑える病理画像向け新手法の開発～病理診断の精度向上と根拠の一貫性への貢献に期待～ — <b>北海道大学 プレスリリース</b> <a href="https://www.hokudai.ac.jp/news/2026/03/post-2211.html" target="_blank" rel="noopener">[Link]</a>' },
   { date: "2026/01/13", html: '北海道大学のAI人材育成講座「DREP」、150の企業や自治体に広がる — <b>日本経済新聞</b> <a href="https://www.nikkei.com/article/DGXZQOFC183ZI0Y5A211C2000000/" target="_blank" rel="noopener">[Link]</a>' },
