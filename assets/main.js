@@ -179,7 +179,6 @@
   applyFilters();
 
   /* ---------- Other data-driven sections ---------- */
-  renderPlainList(document.getElementById("talksList"), TALKS);
   renderPlainList(document.getElementById("awardsPersonal"), AWARDS_PERSONAL);
   renderPlainList(document.getElementById("awardsStudents"), AWARDS_STUDENTS);
   renderPlainList(document.getElementById("fundingList"), FUNDING);
@@ -192,8 +191,8 @@
     about: "#about", experience: "#about",
     news: "#news",
     publications: "#publications", projects: "#publications",
-    awards: "#awards", funding: "#funding", collaborations: "#collaborations",
-    talks: "#talks", media: "#media",
+    awards: "#awards", funding: "#funding",
+    media: "#media",
     service: "#service"
   };
   const sections = [...document.querySelectorAll("main section[id]")];
