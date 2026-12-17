@@ -5,6 +5,7 @@
 
 // ---------- News (newest first). First 8 shown by default. ----------
 const NEWS = [
+  { date: "2026/12", html: 'I will serve as an Area Chair for <a href="https://2027.acmmm.org/" target="_blank" rel="noopener">ACM MM 2027</a>!' },
   { date: "2026/12", html: '<a href="https://openreview.net/forum?id=sG6xEnJOOo" target="_blank" rel="noopener">TGVF</a> was featured in <a href="https://www.denso.com/jp/ja/newsroom/news/2026/20261214-02/" target="_blank" rel="noopener">DENSO News</a>!' },
   { date: "2026/12", html: 'My research proposal has been selected for <a href="https://www.jst.go.jp/pr/info/info1892/index.html" target="_blank" rel="noopener">JST BOOST</a> (the only one from Hokkaido University in 2026)!' },
   { date: "2026/12", html: 'Two papers (<a href="https://arxiv.org/abs/2608.03269" target="_blank" rel="noopener">ProtoBlend</a>, <a href="https://arxiv.org/abs/2608.03218" target="_blank" rel="noopener">SRG</a>) have been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI 2027</a>!' },
