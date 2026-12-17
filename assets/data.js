@@ -5,6 +5,7 @@
 
 // ---------- News (newest first). First 8 shown by default. ----------
 const NEWS = [
+  { date: "2026/12", html: 'Two papers (<a href="https://arxiv.org/abs/2609.34343" target="_blank" rel="noopener">Composition Gap in DD</a>, <a href="https://arxiv.org/abs/2612.07147" target="_blank" rel="noopener">RIM-Hash</a>) have been accepted to <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener">ICLR 2027</a>!' },
   { date: "2026/12", html: 'I will serve as an Area Chair for <a href="https://2027.acmmm.org/" target="_blank" rel="noopener">ACM MM 2027</a>!' },
   { date: "2026/12", html: '<a href="https://openreview.net/forum?id=sG6xEnJOOo" target="_blank" rel="noopener">TGVF</a> was featured in <a href="https://www.denso.com/jp/ja/newsroom/news/2026/20261214-02/" target="_blank" rel="noopener">DENSO News</a>!' },
   { date: "2026/12", html: 'My research proposal has been selected for <a href="https://www.jst.go.jp/pr/info/info1892/index.html" target="_blank" rel="noopener">JST BOOST</a> (the only one from Hokkaido University in 2026)!' },
@@ -60,14 +61,6 @@ const PUBS = [
     authors: "Hongxu Ma*, Guang Li*, Shijie Wang, Dongzhan Zhou, Suorong Yang, Baoli Sun, Takahiro Ogawa, Miki Haseyama, Zhihui Wang",
     note: "*Equal Contribution",
     links: [ ["arXiv","https://arxiv.org/abs/2609.34299"] ] },
-  { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/09b", venueFull: 'Preprint', pubinfo: '',
-    title: "The Composition Gap in Dataset Distillation",
-    authors: "Guang Li, Takahiro Ogawa, Miki Haseyama",
-    links: [ ["arXiv","https://arxiv.org/abs/2609.34343"] ] },
-  { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/09a", venueFull: 'Preprint', pubinfo: '',
-    title: "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
-    authors: "Linfeng Ye, Zhixiang Chi, Wenbo Yang, Wei Zhang, Guang Li, Zhao Li, Takahiro Ogawa, Miki Haseyama, Zhou Wang, En-Hui Yang, Konstantinos N. Plataniotis",
-    links: [ ["arXiv","https://arxiv.org/abs/2612.07147"] ] },
   { type: "preprint", venue: "PREPRINT", year: 2026, venueFull: 'Preprint', pubinfo: '',
     title: "Benchmarking Task Takeover Across Agent Handoffs",
     authors: "Wenyuan Li, Guang Li, Dongyuan Li, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama",
@@ -102,6 +95,14 @@ const PUBS = [
     links: [ ["arXiv","https://arxiv.org/abs/2511.17890"] ] },
 
   // ===== Conference =====
+  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12b",
+    title: "The Composition Gap in Dataset Distillation",
+    authors: "Guang Li, Takahiro Ogawa, Miki Haseyama",
+    links: [ ["arXiv","https://arxiv.org/abs/2609.34343"], ["Paper",""] ] },
+  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12a",
+    title: "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
+    authors: "Linfeng Ye, Zhixiang Chi, Wenbo Yang, Wei Zhang, Guang Li, Zhao Li, Takahiro Ogawa, Miki Haseyama, Zhou Wang, En-Hui Yang, Konstantinos N. Plataniotis",
+    links: [ ["arXiv","https://arxiv.org/abs/2612.07147"], ["Paper",""] ] },
   { type: "conference", venue: "AAAI 2027", year: 2027, venueFull: 'AAAI Conference on Artificial Intelligence (AAAI)', pubinfo: 'Montréal, QC, Canada, 2027',
     title: "Efficient Video Dataset Distillation via Cluster-Guided Prototype Blending",
     authors: "Chongle Ren, Guang Li, Wenbo Huang, Naoki Saito, Takahiro Ogawa, Miki Haseyama",
