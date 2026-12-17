@@ -31,10 +31,6 @@ const NEWS = [
 // Author name "Guang Li" is bolded automatically.
 const PUBS = [
   // ===== Preprints =====
-  { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/11", venueFull: 'Preprint', pubinfo: '',
-    title: "Dataset Distillation: Past, Present, and Future",
-    authors: "Guang Li, Duo Su, Junjie Hou, Yawen Zou, Linfeng Ye, Wenbo Huang, Mingzhuo Li, George Cazenavette, Xindi Wu, Suorong Yang, Chunzhi Gu, Ren Togo, Keisuke Maeda, Chao Zhang, Kai Wang, Bo Zhao, Zhiqiang Shen, Huan Wang, Takahiro Ogawa, Boxin Shi, Konstantinos N. Plataniotis, Miki Haseyama",
-    links: [ ["arXiv",""] ] },
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/10d", venueFull: 'Preprint', pubinfo: '',
     title: "Learning Text Targets for Generative Multimodal Dataset Distillation",
     authors: "Chongle Ren, Guang Li, Wenbo Huang, Zhenghao Chen, Naoki Saito, Takahiro Ogawa, Miki Haseyama",
