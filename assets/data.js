@@ -95,11 +95,11 @@ const PUBS = [
     links: [ ["arXiv","https://arxiv.org/abs/2511.17890"] ] },
 
   // ===== Conference =====
-  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12b",
+  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'pp. 1–56, San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12b",
     title: "The Composition Gap in Dataset Distillation",
     authors: "Guang Li, Takahiro Ogawa, Miki Haseyama",
     links: [ ["arXiv","https://arxiv.org/abs/2609.34343"], ["Paper","https://openreview.net/forum?id=ceDyzYWJuu"] ] },
-  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12a",
+  { type: "conference", venue: "ICLR 2027", year: 2027, venueFull: 'International Conference on Learning Representations (ICLR)', pubinfo: 'pp. 1–42, San Francisco, CA, USA, 2027', selected: true, accepted: "2026/12a",
     title: "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
     authors: "Linfeng Ye, Zhixiang Chi, Wenbo Yang, Wei Zhang, Guang Li, Zhao Li, Takahiro Ogawa, Miki Haseyama, Zhou Wang, En-Hui Yang, Konstantinos N. Plataniotis",
     links: [ ["arXiv","https://arxiv.org/abs/2612.07147"], ["Paper","https://openreview.net/forum?id=AbstEvyxI3"] ] },
