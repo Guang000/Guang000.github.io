@@ -31,6 +31,10 @@ const NEWS = [
 // Author name "Guang Li" is bolded automatically.
 const PUBS = [
   // ===== Preprints =====
+  { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12d", venueFull: 'Preprint', pubinfo: '',
+    title: "HistoIQ: Rethinking Image Quality Assessment for Digital Pathology",
+    authors: "Linfeng Ye, Guang Li, Conghao Xiong, Paul Yang, Zhixiang Chi, Kaihao Zhao, Zhao Li, Emily Wilkins, Zeya Yan, Mingyu Sun, Cong Cong, Yongqi Chen, Sidong Liu, Takeshi Munekata, Aya Matsuda, Takahiro Ogawa, Kyoko Hida, Miki Haseyama, Lina Chen, Keyan Ding, Zhou Wang, En-hui Yang, Savvas Damaskinos, Konstantinos N. Plataniotis",
+    links: [ ["arXiv",""] ] },
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12c", venueFull: 'Preprint', pubinfo: '',
     title: "Dataset Distillation: Past, Present, and Future",
     authors: "Guang Li, Duo Su, Junjie Hou, Yawen Zou, Linfeng Ye, Wenbo Huang, Mingzhuo Li, George Cazenavette, Xindi Wu, Suorong Yang, Chunzhi Gu, Ren Togo, Keisuke Maeda, Chao Zhang, Kai Wang, Bo Zhao, Zhiqiang Shen, Huan Wang, Takahiro Ogawa, Miki Haseyama, Boxin Shi, Konstantinos N. Plataniotis",
@@ -38,10 +42,6 @@ const PUBS = [
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12b", venueFull: 'Preprint', pubinfo: '',
     title: "How Much Source Data Does Distribution Matching Need?",
     authors: "Guang Li, Takahiro Ogawa, Miki Haseyama",
-    links: [ ["arXiv",""] ] },
-  { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12a", venueFull: 'Preprint', pubinfo: '',
-    title: "HistoIQ: Rethinking Image Quality Assessment for Digital Pathology",
-    authors: "Linfeng Ye, Guang Li, Conghao Xiong, Paul Yang, Zhixiang Chi, Kaihao Zhao, Zhao Li, Emily Wilkins, Zeya Yan, Mingyu Sun, Cong Cong, Yongqi Chen, Sidong Liu, Takeshi Munekata, Aya Matsuda, Takahiro Ogawa, Kyoko Hida, Miki Haseyama, Lina Chen, Keyan Ding, Zhou Wang, En-hui Yang, Savvas Damaskinos, Konstantinos N. Plataniotis",
     links: [ ["arXiv",""] ] },
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/10d", venueFull: 'Preprint', pubinfo: '',
     title: "Learning Text Targets for Generative Multimodal Dataset Distillation",
