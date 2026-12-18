@@ -33,7 +33,7 @@ const PUBS = [
   // ===== Preprints =====
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12c", venueFull: 'Preprint', pubinfo: '',
     title: "Dataset Distillation: Past, Present, and Future",
-    authors: "Guang Li, Duo Su, Junjie Hou, Yawen Zou, Linfeng Ye, Wenbo Huang, Mingzhuo Li, George Cazenavette, Xindi Wu, Suorong Yang, Chunzhi Gu, Ren Togo, Keisuke Maeda, Chao Zhang, Kai Wang, Bo Zhao, Zhiqiang Shen, Huan Wang, Takahiro Ogawa, Boxin Shi, Konstantinos N. Plataniotis, Miki Haseyama",
+    authors: "Guang Li, Duo Su, Junjie Hou, Yawen Zou, Linfeng Ye, Wenbo Huang, Mingzhuo Li, George Cazenavette, Xindi Wu, Suorong Yang, Chunzhi Gu, Ren Togo, Keisuke Maeda, Chao Zhang, Kai Wang, Bo Zhao, Zhiqiang Shen, Huan Wang, Takahiro Ogawa, Miki Haseyama, Boxin Shi, Konstantinos N. Plataniotis",
     links: [ ["arXiv",""] ] },
   { type: "preprint", venue: "PREPRINT", year: 2026, selected: true, accepted: "2026/12b", venueFull: 'Preprint', pubinfo: '',
     title: "How Much Source Data Does Distribution Matching Need?",
